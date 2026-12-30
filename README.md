@@ -47,6 +47,7 @@ Newer Android phones block this switch for apps from outside the Play Store. You
 | Network | The connection with CAI Backup on your own computer. The app connects to nothing else. |
 | Notifications and vibration | Tells you when the copying stops. It never makes a sound. |
 | Keep running | Keeps the connection while your screen is off. |
+| Close background apps | Restarts the C.ai app when it crashed or went black. Nothing else. |
 
 A volume button always stops the typing. Finished? Switch the accessibility permission off again.
 
